@@ -6,3 +6,4 @@ node_modules/**
 .vscodeignore
 CONTRIBUTING.md
 *.vsix
+sera-workspace/**
