@@ -7,3 +7,6 @@ node_modules/**
 CONTRIBUTING.md
 *.vsix
 sera-workspace/**
+.eslintrc.json
+.prettierrc.json
+test/**
