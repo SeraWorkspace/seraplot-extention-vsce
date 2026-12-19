@@ -1,0 +1,48 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VSCE_PAT: ${{ secrets.VSCE_PAT }}
+      OVSX_PAT: ${{ secrets.OVSX_PAT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: SeraWorkspace/Sera-workspace
+          path: sera-workspace
+          sparse-checkout: |
+            book.toml
+            docs/theme/wasm
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - id: meta
+        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+      - if: startsWith(github.ref, 'refs/tags/')
+        run: test "${GITHUB_REF_NAME}" = "v${{ steps.meta.outputs.version }}"
+      - run: npm run sync-wasm -- sera-workspace
+      - run: npx vsce package --no-dependencies -o "seraplot-vscode-${{ steps.meta.outputs.version }}.vsix"
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.meta.outputs.version }}
+          name: SeraPlot for VS Code ${{ steps.meta.outputs.version }}
+          generate_release_notes: true
+          make_latest: true
+          files: seraplot-vscode-${{ steps.meta.outputs.version }}.vsix
+      - if: env.VSCE_PAT != ''
+        run: npx vsce publish --no-dependencies --packagePath "seraplot-vscode-${{ steps.meta.outputs.version }}.vsix" -p "$VSCE_PAT"
+      - if: env.OVSX_PAT != ''
+        run: npx --yes ovsx publish "seraplot-vscode-${{ steps.meta.outputs.version }}.vsix" -p "$OVSX_PAT"
