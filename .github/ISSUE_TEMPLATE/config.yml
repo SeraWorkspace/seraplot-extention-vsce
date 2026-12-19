@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Chart engine bug
+    url: https://github.com/SeraWorkspace/Sera-workspace/issues
+    about: Problems with a chart itself belong to the SeraPlot engine repository.
+  - name: Questions and show-and-tell
+    url: https://github.com/SeraWorkspace/Sera-workspace/discussions
+    about: Ask the community.
