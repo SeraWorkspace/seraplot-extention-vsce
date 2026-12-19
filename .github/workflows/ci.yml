@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: SeraWorkspace/Sera-workspace
+          path: sera-workspace
+          sparse-checkout: |
+            book.toml
+            docs/theme/wasm
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --check out/extension.js && node --check out/runtimeCatalog.js && node --check out/wheelLoader.js
+      - run: npm run sync-wasm -- sera-workspace
+      - run: npx vsce package --no-dependencies -o seraplot-vscode.vsix
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seraplot-vscode
+          path: seraplot-vscode.vsix
