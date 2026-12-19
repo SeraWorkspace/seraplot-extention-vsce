@@ -35,7 +35,7 @@
     "matplotlib",
     "plotly"
   ],
-  "main": "./out/extension.js",
+  "main": "./src/extension.js",
   "activationEvents": [
     "onStartupFinished"
   ],
@@ -510,10 +510,16 @@
   },
   "scripts": {
     "sync-wasm": "node scripts/sync-wasm.mjs",
+    "lint": "eslint src test",
+    "format": "prettier --write src test",
+    "format:check": "prettier --check src test",
+    "test": "node --test test/activation.test.js",
     "package": "vsce package",
     "vscode:prepublish": "node scripts/check-bundle.mjs"
   },
   "devDependencies": {
-    "@vscode/vsce": "^3.2.1"
+    "@vscode/vsce": "^3.2.1",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3"
   }
 }
