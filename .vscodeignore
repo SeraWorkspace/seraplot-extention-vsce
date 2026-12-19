@@ -1,0 +1,8 @@
+.github/**
+scripts/**
+node_modules/**
+**/*.map
+.gitignore
+.vscodeignore
+CONTRIBUTING.md
+*.vsix
