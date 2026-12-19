@@ -8,3 +8,4 @@ __pycache__/
 .vscode-test/
 media/seraplot-web.js
 media/seraplot_bg.wasm
+sera-workspace/
