@@ -1,0 +1,182 @@
+{
+  "import": {
+    "prefix": "spi",
+    "scope": "python",
+    "body": ["import seraplot as sp"],
+    "description": "Import seraplot"
+  },
+  "config": {
+    "prefix": "spconfig",
+    "scope": "python",
+    "body": [
+      "sp.config(",
+      "    background=\"${1:#0f172a}\",",
+      "    palette=[${2:0x6366F1, 0xF43F5E, 0x10B981, 0xF59E0B}],",
+      "    font=\"${3:Inter}\",",
+      "    font_size=${4:12},",
+      "    title_size=${5:16},",
+      "    border_radius=${6:8},",
+      "    opacity=${7:1.0},",
+      "    responsive=${8:True},",
+      "    animation=${9:True},",
+      "    animation_duration=${10:400},",
+      "    crosshair=${11:True},",
+      "    zoom=${12:True},",
+      "    tooltip=${13:True},",
+      "    gridlines=${14:True},",
+      "    export_button=${15:True},",
+      "    locale=\"${16:en}\",",
+      "    thousands_sep=\"${17:,}\",",
+      "    margin=${18:20},",
+      ")"
+    ],
+    "description": "Full sp.config(...) snippet"
+  },
+  "bar":          { "prefix": "spbar",        "scope": "python", "body": ["chart = sp.bar(\"${1:Bar}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[10,20,15]})", "chart.save(\"${4:bar.html}\")"], "description": "Bar chart" },
+  "bar_horiz":    { "prefix": "spbarh",       "scope": "python", "body": ["chart = sp.bar(\"${1:Bar}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[10,20,15]}, orientation=\"horizontal\")", "chart.save(\"${4:bar_h.html}\")"], "description": "Native horizontal bar (orientation=\"horizontal\")" },
+  "bar_rotate":   { "prefix": "spbarrot",     "scope": "python", "body": ["chart = sp.bar(\"${1:Bar}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[10,20,15]}, orientation_option=${4|1,2,3,4|})", "chart.save(\"${5:bar_rot.html}\")"], "description": "Bar with universal 4-way rotation (1=0deg,2=90deg,3=180deg,4=270deg)" },
+  "rotate_chain": { "prefix": "sprotate",     "scope": "python", "body": ["chart = chart.rotate(${1|0,90,180,270|})"], "description": "Rotate any chart 0/90/180/270 degrees (chain)" },
+  "hbar":         { "prefix": "sphbar",       "scope": "python", "body": ["chart = sp.hbar(\"${1:HBar}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[10,20,15]})", "chart.save(\"${4:hbar.html}\")"], "description": "Horizontal bar chart" },
+  "grouped_bar":  { "prefix": "spgroupbar",   "scope": "python", "body": ["chart = sp.grouped_bar(\"${1:Grouped}\", groups=${2:[\"G1\",\"G2\"]}, series={\"A\":[1,2],\"B\":[3,4]})", "chart.save(\"${3:grouped.html}\")"], "description": "Grouped bar chart" },
+  "stacked_bar":  { "prefix": "spstackbar",   "scope": "python", "body": ["chart = sp.stacked_bar(\"${1:Stacked}\", groups=${2:[\"G1\",\"G2\"]}, series={\"A\":[1,2],\"B\":[3,4]})", "chart.save(\"${3:stacked.html}\")"], "description": "Stacked bar chart" },
+  "line":         { "prefix": "spline",       "scope": "python", "body": ["chart = sp.line(\"${1:Line}\", x=${2:[1,2,3,4]}, y=${3:[10,20,15,25]})", "chart.save(\"${4:line.html}\")"], "description": "Line chart" },
+  "multiline":    { "prefix": "spmultiline",  "scope": "python", "body": ["chart = sp.multiline(\"${1:Multi}\", x=${2:[1,2,3]}, series={\"A\":[1,2,3],\"B\":[3,2,1]})", "chart.save(\"${3:multi.html}\")"], "description": "Multi-line chart" },
+  "area":         { "prefix": "sparea",       "scope": "python", "body": ["chart = sp.area(\"${1:Area}\", x=${2:[1,2,3,4]}, y=${3:[10,20,15,25]})", "chart.save(\"${4:area.html}\")"], "description": "Area chart" },
+  "scatter":      { "prefix": "spscatter",    "scope": "python", "body": ["chart = sp.scatter(\"${1:Scatter}\", x=${2:[1,2,3,4]}, y=${3:[3,7,2,8]})", "chart.save(\"${4:scatter.html}\")"], "description": "Scatter chart" },
+  "bubble":       { "prefix": "spbubble",     "scope": "python", "body": ["chart = sp.bubble(\"${1:Bubble}\", x=${2:[1,2,3]}, y=${3:[3,1,2]}, sizes=${4:[20,40,30]})", "chart.save(\"${5:bubble.html}\")"], "description": "Bubble chart" },
+  "histogram":    { "prefix": "sphist",       "scope": "python", "body": ["chart = sp.hist(\"${1:Hist}\", values=${2:[1,2,2,3,3,3,4]})", "chart.save(\"${3:hist.html}\")"], "description": "Histogram" },
+  "boxplot":      { "prefix": "spbox",        "scope": "python", "body": ["chart = sp.boxplot(\"${1:Box}\", series={\"A\":[1,2,3,4,5],\"B\":[2,3,4,5,6]})", "chart.save(\"${2:box.html}\")"], "description": "Box plot" },
+  "violin":       { "prefix": "spviolin",     "scope": "python", "body": ["chart = sp.violin(\"${1:Violin}\", labels=${2:[\"A\",\"A\",\"B\",\"B\"]}, values=${3:[1,2,3,4]}, variant=\"${4|basic,box,quartile,mean,points,strip,horizontal,split,half,rainbow|}\")", "chart.save(\"${5:violin.html}\")"], "description": "Violin plot (variants: basic, box, quartile, mean, points, strip, horizontal, split, half, rainbow)" },
+  "kde":          { "prefix": "spkde",        "scope": "python", "body": ["chart = sp.kde(\"${1:KDE}\", values=${2:[1.2,1.4,1.6,2.1,2.3]})", "chart.save(\"${3:kde.html}\")"], "description": "KDE plot" },
+  "ridgeline":    { "prefix": "spridge",      "scope": "python", "body": ["chart = sp.ridgeline(\"${1:Ridge}\", series={\"A\":[1,2,3],\"B\":[2,3,4]})", "chart.save(\"${2:ridge.html}\")"], "description": "Ridgeline" },
+  "heatmap":      { "prefix": "spheatmap",    "scope": "python", "body": ["chart = sp.heatmap(\"${1:Heat}\", matrix=${2:[[1,2],[3,4]]})", "chart.save(\"${3:heat.html}\")"], "description": "Heatmap" },
+  "pie":          { "prefix": "sppie",        "scope": "python", "body": ["chart = sp.pie(\"${1:Pie}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[30,50,20]})", "chart.save(\"${4:pie.html}\")"], "description": "Pie chart" },
+  "donut":        { "prefix": "spdonut",      "scope": "python", "body": ["chart = sp.donut(\"${1:Donut}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[30,50,20]})", "chart.save(\"${4:donut.html}\")"], "description": "Donut chart" },
+  "radar":        { "prefix": "spradar",      "scope": "python", "body": ["chart = sp.radar(\"${1:Radar}\", axes=${2:[\"A\",\"B\",\"C\",\"D\"]}, values=${3:[3,5,2,4]})", "chart.save(\"${4:radar.html}\")"], "description": "Radar chart" },
+  "lollipop":     { "prefix": "splollipop",   "scope": "python", "body": ["chart = sp.lollipop(\"${1:Lolli}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[10,20,15]})", "chart.save(\"${4:lolli.html}\")"], "description": "Lollipop chart" },
+  "treemap":      { "prefix": "sptreemap",    "scope": "python", "body": ["chart = sp.treemap(\"${1:Treemap}\", labels=${2:[\"A\",\"B\",\"C\"]}, values=${3:[40,30,20]})", "chart.save(\"${4:tree.html}\")"], "description": "Treemap" },
+  "sunburst":     { "prefix": "spsunburst",   "scope": "python", "body": ["chart = sp.sunburst(\"${1:Sun}\", labels=${2:[\"A\",\"B\"]}, parents=${3:[\"\",\"A\"]}, values=${4:[10,5]})", "chart.save(\"${5:sun.html}\")"], "description": "Sunburst" },
+  "funnel":       { "prefix": "spfunnel",     "scope": "python", "body": ["chart = sp.funnel(\"${1:Funnel}\", labels=${2:[\"Lead\",\"Qual\",\"Won\"]}, values=${3:[100,40,10]})", "chart.save(\"${4:funnel.html}\")"], "description": "Funnel" },
+  "waterfall":    { "prefix": "spwaterfall",  "scope": "python", "body": ["chart = sp.waterfall(\"${1:Waterfall}\", labels=${2:[\"Start\",\"+A\",\"-B\",\"End\"]}, values=${3:[100,30,-20,110]})", "chart.save(\"${4:water.html}\")"], "description": "Waterfall" },
+  "candlestick":  { "prefix": "spcandle",     "scope": "python", "body": ["chart = sp.candlestick(\"${1:OHLC}\", o=${2:[10]}, h=${3:[12]}, l=${4:[9]}, c=${5:[11]})", "chart.save(\"${6:ohlc.html}\")"], "description": "Candlestick" },
+  "dumbbell":     { "prefix": "spdumb",       "scope": "python", "body": ["chart = sp.dumbbell(\"${1:Dumb}\", labels=${2:[\"A\",\"B\"]}, start=${3:[1,2]}, end=${4:[5,4]})", "chart.save(\"${5:dumb.html}\")"], "description": "Dumbbell" },
+  "slope":        { "prefix": "spslope",      "scope": "python", "body": ["chart = sp.slope(\"${1:Slope}\", labels=${2:[\"A\",\"B\"]}, before=${3:[10,20]}, after=${4:[15,18]})", "chart.save(\"${5:slope.html}\")"], "description": "Slope chart" },
+  "bullet":       { "prefix": "spbullet",     "scope": "python", "body": ["chart = sp.bullet(\"${1:Bullet}\", value=${2:75}, target=${3:80})", "chart.save(\"${4:bullet.html}\")"], "description": "Bullet chart" },
+  "gauge":        { "prefix": "spgauge",      "scope": "python", "body": ["chart = sp.gauge(\"${1:Gauge}\", value=${2:65}, vmin=${3:0}, vmax=${4:100})", "chart.save(\"${5:gauge.html}\")"], "description": "Gauge" },
+  "parallel":     { "prefix": "spparallel",   "scope": "python", "body": ["chart = sp.parallel(\"${1:Parallel}\", axes=${2:[\"a\",\"b\",\"c\"]}, rows=${3:[[1,2,3],[2,3,1]]})", "chart.save(\"${4:par.html}\")"], "description": "Parallel coordinates" },
+  "wordcloud":    { "prefix": "spwords",      "scope": "python", "body": ["chart = sp.wordcloud(\"${1:Words}\", words=${2:{\"hello\":10,\"world\":7}})", "chart.save(\"${3:words.html}\")"], "description": "Word cloud" },
+  "scatter3d":    { "prefix": "spscatter3d",  "scope": "python", "body": ["chart = sp.scatter3d(\"${1:S3D}\", x=${2:[1,2,3]}, y=${3:[3,1,2]}, z=${4:[2,3,1]})", "chart.save(\"${5:s3d.html}\")"], "description": "Scatter 3D" },
+  "bar3d":        { "prefix": "spbar3d",      "scope": "python", "body": ["chart = sp.bar3d(\"${1:Bar3D}\", labels=${2:[\"A\",\"B\"]}, values=${3:[10,20]})", "chart.save(\"${4:bar3d.html}\")"], "description": "Bar 3D" },
+  "line3d":       { "prefix": "spline3d",     "scope": "python", "body": ["chart = sp.line3d(\"${1:L3D}\", x=${2:[1,2,3]}, y=${3:[1,2,3]}, z=${4:[3,2,1]})", "chart.save(\"${5:l3d.html}\")"], "description": "Line 3D" },
+  "radar3d":      { "prefix": "spradar3d",    "scope": "python", "body": ["chart = sp.radar3d(\"${1:R3D}\", axes=${2:[\"A\",\"B\",\"C\"]}, values=${3:[3,5,2]})", "chart.save(\"${4:r3d.html}\")"], "description": "Radar 3D" },
+  "heatmap3d":    { "prefix": "spheat3d",     "scope": "python", "body": ["chart = sp.heatmap3d(\"${1:H3D}\", matrix=${2:[[1,2],[3,4]]})", "chart.save(\"${3:h3d.html}\")"], "description": "Heatmap 3D" },
+  "globe3d":      { "prefix": "spglobe",      "scope": "python", "body": ["chart = sp.globe3d(\"${1:Globe}\", lats=${2:[48.85,40.71]}, lons=${3:[2.35,-74.0]}, values=${4:[10,20]})", "chart.save(\"${5:globe.html}\")"], "description": "Globe 3D" },
+  "bubble_map":   { "prefix": "spmap",        "scope": "python", "body": ["chart = sp.bubble_map(\"${1:Map}\", lats=${2:[48.85,40.71]}, lons=${3:[2.35,-74.0]}, sizes=${4:[20,40]})", "chart.save(\"${5:map.html}\")"], "description": "Bubble map" },
+  "choropleth":   { "prefix": "spchoro",      "scope": "python", "body": ["chart = sp.choropleth(\"${1:Choro}\", regions=${2:[\"FR\",\"US\"]}, values=${3:[10,20]})", "chart.save(\"${4:choro.html}\")"], "description": "Choropleth" },
+  "kmeans":       { "prefix": "spkmeans",     "scope": "python", "body": ["chart = sp.kmeans(\"${1:KMeans}\", x_values=${2:xs}, y_values=${3:ys}, k=${4:3})", "chart.save(\"${5:kmeans.html}\")"], "description": "KMeans clustering chart" },
+  "dbscan":       { "prefix": "spdbscan",     "scope": "python", "body": ["chart = sp.dbscan(\"${1:DBSCAN}\", x_values=${2:xs}, y_values=${3:ys}, eps=${4:0.5}, min_samples=${5:5})", "chart.save(\"${6:dbscan.html}\")"], "description": "DBSCAN chart" },
+  "dbscan3d":     { "prefix": "spdbscan3d",   "scope": "python", "body": ["chart = sp.dbscan3d(\"${1:DBSCAN3D}\", x_values=${2:xs}, y_values=${3:ys}, z_values=${4:zs}, eps=${5:0.5}, min_samples=${6:5})", "chart.save(\"${7:dbscan3d.html}\")"], "description": "DBSCAN 3D chart" },
+  "automl": {
+    "prefix": "spauto",
+    "scope": "python",
+    "body": [
+      "result = sp.auto_classify(${1:X}, ${2:y}, time_budget_s=${3:30})",
+      "print(result.best_model, result.best_score)"
+    ],
+    "description": "AutoML auto_classify"
+  },
+  "drift": {
+    "prefix": "spdrift",
+    "scope": "python",
+    "body": ["report = sp.drift(${1:reference_df}, ${2:current_df})"],
+    "description": "Data drift report"
+  },
+  "facet": {
+    "prefix": "spfacet",
+    "scope": "python",
+    "body": ["chart = sp.facet(\"${1:Facets}\", df=${2:df}, by=\"${3:category}\", x=\"${4:x}\", y=\"${5:y}\")", "chart.save(\"${6:facet.html}\")"],
+    "description": "Facet grid"
+  },
+  "lttb": {
+    "prefix": "splttb",
+    "scope": "python",
+    "body": ["xs2, ys2 = sp.lttb(${1:xs}, ${2:ys}, ${3:1000})"],
+    "description": "Largest-triangle-three-buckets downsampling"
+  },
+  "RandomForest": {
+    "prefix": "sprf",
+    "scope": "python",
+    "body": [
+      "model = sp.RandomForestClassifier(n_estimators=${1:200}, max_depth=${2:None}, random_state=${3:42})",
+      "model.fit(${4:X_train}, ${5:y_train})",
+      "preds = model.predict(${6:X_test})"
+    ],
+    "description": "RandomForestClassifier"
+  },
+  "GradientBoosting": {
+    "prefix": "spgb",
+    "scope": "python",
+    "body": [
+      "model = sp.GradientBoostingClassifier(n_estimators=${1:200}, learning_rate=${2:0.1}, max_depth=${3:3}, random_state=${4:42})",
+      "model.fit(${5:X_train}, ${6:y_train})"
+    ],
+    "description": "GradientBoostingClassifier"
+  },
+  "LogisticRegression": {
+    "prefix": "splogreg",
+    "scope": "python",
+    "body": [
+      "model = sp.LogisticRegression(C=${1:1.0}, max_iter=${2:1000})",
+      "model.fit(${3:X_train}, ${4:y_train})"
+    ],
+    "description": "LogisticRegression"
+  },
+  "Pipeline": {
+    "prefix": "sppipe",
+    "scope": "python",
+    "body": [
+      "pipe = sp.Pipeline([",
+      "    (\"scaler\", sp.StandardScaler()),",
+      "    (\"model\", sp.${1:LogisticRegression}()),",
+      "])",
+      "pipe.fit(${2:X_train}, ${3:y_train})"
+    ],
+    "description": "Pipeline (scaler + model)"
+  },
+  "GridSearchCV": {
+    "prefix": "spgrid",
+    "scope": "python",
+    "body": [
+      "search = sp.GridSearchCV(",
+      "    estimator=sp.${1:RandomForestClassifier}(),",
+      "    param_grid={\"${2:n_estimators}\": [${3:100, 200, 400}]},",
+      "    cv=${4:5}, n_jobs=${5:-1},",
+      ")",
+      "search.fit(${6:X_train}, ${7:y_train})"
+    ],
+    "description": "GridSearchCV"
+  },
+  "train_test_split": {
+    "prefix": "sptts",
+    "scope": "python",
+    "body": ["X_train, X_test, y_train, y_test = sp.train_test_split(${1:X}, ${2:y}, test_size=${3:0.2}, random_state=${4:42})"],
+    "description": "Train/test split"
+  },
+  "demo": {
+    "prefix": "spdemo",
+    "scope": "python",
+    "body": [
+      "import seraplot as sp",
+      "",
+      "sp.set_auto_display(False)",
+      "",
+      "chart = sp.scatter(",
+      "    \"${1:Demo}\",",
+      "    x=${2:[1, 2, 3, 4, 5, 6, 7, 8]},",
+      "    y=${3:[3, 7, 2, 8, 5, 9, 4, 6]},",
+      ")",
+      "chart.save(\"${4:demo.html}\")"
+    ],
+    "description": "SeraPlot demo file"
+  }
+}
