@@ -2,7 +2,7 @@
   "name": "seraplot-vscode",
   "displayName": "SeraPlot",
   "description": "Live preview, gallery, theme studio and snippets for SeraPlot — high-performance Rust charts for Python, C# and JavaScript/TypeScript.",
-  "version": "0.14.0",
+  "version": "0.14.1",
   "publisher": "feur25",
   "license": "MIT",
   "icon": "logo.png",
