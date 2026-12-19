@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.1 - 2026-12-19
+
+- **The built-in WebAssembly playground works again**: 0.14.0 shipped an empty `media/seraplot-web.js`, so the playground could never load the engine. Releases now pull the current SeraPlot bundle straight from Sera-workspace and refuse to package without it.
+- The extension now lives in its own repository, [SeraWorkspace/seraplot-extention-vsce](https://github.com/SeraWorkspace/seraplot-extention-vsce), with CI on every pull request and a tag-driven release pipeline.
+- Ships the latest engine: map projections and layers, ternary contour/lines/filled, volume charts and WebGL meshes.
+
 ## 0.14.0 - 2026-10-25
 
 - **"Install / Update SeraPlot" now asks which language and which version.** It used to always run a silent `pip install seraplot` with no choice involved. It's now a two-step picker: pick Python (PyPI) / Node.js (npm) / C# (NuGet), then pick a version from the real list fetched live from that registry (PyPI JSON API, npm registry, NuGet flat-container index) — "Latest" is always the first option. npm installs into your workspace folder (asks which one if there are several with a `package.json`); NuGet adds the package to a `.csproj` in your workspace (asks which one if there are several). The quiet background install/update check that already ran on every VS Code startup is untouched — it's a separate, silent PyPI-only path and was never meant to interrupt you with pickers.
