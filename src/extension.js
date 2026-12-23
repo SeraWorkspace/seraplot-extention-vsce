@@ -67,7 +67,9 @@ function activate(context) {
         vscode.commands.registerCommand("seraplot.newDemo", () => insertCommands.newDemo()),
         vscode.commands.registerCommand("seraplot.exportHtml", () => insertCommands.exportHtml()),
         vscode.commands.registerCommand("seraplot.openDocs", () =>
-            vscode.env.openExternal(vscode.Uri.parse("https://feur25.github.io/Sera/")),
+            vscode.env.openExternal(
+                vscode.Uri.parse("https://seraworkspace.github.io/Sera-workspace/introduction.html"),
+            ),
         ),
         vscode.commands.registerCommand("seraplot.keyboardShortcuts", () =>
             vscode.commands.executeCommand("workbench.action.openGlobalKeybindings", "@ext:feur25.seraplot-vscode"),
