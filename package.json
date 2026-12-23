@@ -6,7 +6,7 @@
   "publisher": "feur25",
   "license": "MIT",
   "icon": "logo.png",
-  "homepage": "https://github.com/SeraWorkspace/seraplot-extention-vsce#readme",
+  "homepage": "https://seraworkspace.github.io/Sera-workspace/tooling/vscode.html",
   "bugs": {
     "url": "https://github.com/SeraWorkspace/seraplot-extention-vsce/issues"
   },
@@ -33,7 +33,21 @@
     "automl",
     "rust",
     "matplotlib",
-    "plotly"
+    "plotly",
+    "charts",
+    "plotting",
+    "data-visualization",
+    "dataviz",
+    "live preview",
+    "jupyter",
+    "python",
+    "csharp",
+    "javascript",
+    "typescript",
+    "webassembly",
+    "3d",
+    "maps",
+    "dashboard"
   ],
   "main": "./src/extension.js",
   "activationEvents": [
@@ -521,5 +535,6 @@
     "@vscode/vsce": "^3.2.1",
     "eslint": "^8.57.0",
     "prettier": "^3.3.3"
-  }
+  },
+  "qna": "https://github.com/SeraWorkspace/Sera-workspace/discussions"
 }
