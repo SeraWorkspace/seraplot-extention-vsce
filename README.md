@@ -1,12 +1,21 @@
 <p align="center">
-  <img src="logo_banner.png" alt="SeraPlot for VS Code" width="640">
+  <img src="https://raw.githubusercontent.com/SeraWorkspace/seraplot-extention-vsce/main/logo_banner.png" alt="SeraPlot for VS Code" width="640">
 </p>
 
 <p align="center">
   <a href="https://github.com/SeraWorkspace/seraplot-extention-vsce/releases/latest"><img src="https://img.shields.io/github/v/release/SeraWorkspace/seraplot-extention-vsce?label=vsix&color=6366f1" alt="Latest release"></a>
   <a href="https://github.com/SeraWorkspace/seraplot-extention-vsce/actions/workflows/ci.yml"><img src="https://github.com/SeraWorkspace/seraplot-extention-vsce/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/SeraWorkspace/Sera-workspace"><img src="https://img.shields.io/badge/engine-SeraPlot-0f172a" alt="SeraPlot engine"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-22c55e" alt="MIT"></a>
+  <a href="https://github.com/SeraWorkspace/seraplot-extention-vsce/blob/main/LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-22c55e" alt="MIT"></a>
+</p>
+
+<p align="center">
+  <a href="https://seraworkspace.github.io/Sera-workspace/tooling/vscode.html"><b>Extension guide</b></a> ·
+  <a href="https://seraworkspace.github.io/Sera-workspace/">Official site</a> ·
+  <a href="https://seraworkspace.github.io/Sera-workspace/getting-started/installation.html">Getting started</a> ·
+  <a href="https://seraworkspace.github.io/Sera-workspace/showcase.html">Chart catalog</a> ·
+  <a href="https://seraworkspace.github.io/Sera-workspace/getting-started/chart-methods.html">Chart methods</a> ·
+  <a href="https://github.com/SeraWorkspace/Sera-workspace/discussions">Discussions</a>
 </p>
 
 ## Install
@@ -41,11 +50,11 @@ Rust/Python charts.
 If you want to create charts live and get instant previews, this addon is made for you.
 A bit of context: this tool is a companion to my original library called SeraPlot. I’ve been developing the framework for over a year now. It was created to address my own needs — a fully-featured, highly customizable data tool, a real all-in-one solution: data visualization, neural networks, machine learning, and more.
 
-The goal is to avoid having a billion imports, be 2x to thousands of times faster and lighter, and remain portable across multiple languages. If you enjoy coding in C# (because honestly, it’s better), go for it — it’s available there as well. (Well, it exists, but you’ll have to message me for now — I’ll send you the package since it’s not yet published on NuGet. I’m waiting to release a more complete version.)
+The goal is to avoid having a billion imports, be 2x to thousands of times faster and lighter, and remain portable across multiple languages. If you enjoy coding in C# (because honestly, it’s better), go for it — it’s available there as well. (It’s on [NuGet](https://www.nuget.org/packages/SeraPlot): `dotnet add package SeraPlot`.)
 
 I work on this alone in my spare time, so progress can take a while. If you want more information, feel free to check out the documentation — it’s available in both English and French and goes into much more detail about the tool. I still try to update the extension once a week.
 
-Documentation: : <https://seraworkspace.github.io/Sera-workspace/introduction.html>
+Documentation: <https://seraworkspace.github.io/Sera-workspace/tooling/vscode.html>
 
 ## Highlights
 
@@ -104,11 +113,22 @@ Documentation: : <https://seraworkspace.github.io/Sera-workspace/introduction.ht
 
 > Extension make it by : [feur25](https://github.com/feur25)
 
-> Documentation : <https://seraworkspace.github.io/Sera-workspace/introduction.html>
+> Documentation : <https://seraworkspace.github.io/Sera-workspace/>
 
 <p align="center">
-  <a href="https://seraworkspace.github.io/Sera-workspace/introduction.html"><img src="https://i.ibb.co/WpF73657/logo-banner.png" alt="Seraplot Banner" border="0"></a>
+  <a href="https://seraworkspace.github.io/Sera-workspace/"><img src="https://i.ibb.co/WpF73657/logo-banner.png" alt="Seraplot Banner" border="0"></a>
 </p>
+
+## Links
+
+| | |
+|---|---|
+| **Official site** | [seraworkspace.github.io/Sera-workspace](https://seraworkspace.github.io/Sera-workspace/) · [Extension guide](https://seraworkspace.github.io/Sera-workspace/tooling/vscode.html) |
+| **Docs** | [Getting started](https://seraworkspace.github.io/Sera-workspace/getting-started/installation.html) · [Chart catalog](https://seraworkspace.github.io/Sera-workspace/showcase.html) · [Chart methods](https://seraworkspace.github.io/Sera-workspace/getting-started/chart-methods.html) |
+| **Examples** | [Notebook examples](https://github.com/SeraWorkspace/notebook-sera) |
+| **SeraPlot** | [Sera-workspace](https://github.com/SeraWorkspace/Sera-workspace) · [PyPI](https://pypi.org/project/seraplot/) · [npm](https://www.npmjs.com/package/seraplot) · [NuGet](https://www.nuget.org/packages/SeraPlot) · [Maven Central](https://central.sonatype.com/artifact/io.github.feur25/seraplot) |
+| **Sera Desktop** | [Guide](https://seraworkspace.github.io/Sera-workspace/tooling/desktop.html) · [Repository](https://github.com/SeraWorkspace/sera-desktop) |
+| **Community** | [Discussions](https://github.com/SeraWorkspace/Sera-workspace/discussions) · [Extension issues](https://github.com/SeraWorkspace/seraplot-extention-vsce/issues) · [Contributing](https://github.com/SeraWorkspace/seraplot-extention-vsce/blob/main/CONTRIBUTING.md) · [Changelog](https://github.com/SeraWorkspace/seraplot-extention-vsce/blob/main/CHANGELOG.md) · [Releases](https://github.com/SeraWorkspace/seraplot-extention-vsce/releases) |
 
 ## License
 
