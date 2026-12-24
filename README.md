@@ -18,6 +18,13 @@
   <a href="https://github.com/SeraWorkspace/Sera-workspace/discussions">Discussions</a>
 </p>
 
+<p align="center"><b>Write SeraPlot charts in VS Code and watch them render as you save.</b><br>
+Live preview for Python files, a gallery of every chart, a visual theme studio, snippets and a WebAssembly playground that runs without Python.</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/feur25/seraplot-documentation/main/seraplot-demo.gif" alt="SeraPlot Live Preview rendering a chart beside the Python file in VS Code" width="820">
+</p>
+
 ## Install
 
 - **From a release**: download the latest `seraplot-vscode-*.vsix` from [Releases](https://github.com/SeraWorkspace/seraplot-extention-vsce/releases/latest), then run `code --install-extension seraplot-vscode-<version>.vsix` (or *Extensions → … → Install from VSIX*).
@@ -43,9 +50,7 @@ Releasing is a tag away: bump `version` in `package.json`, add a `CHANGELOG.md` 
 Live preview, gallery, theme studio and snippets for **SeraPlot** — high-performance
 Rust/Python charts.
 
-## Screenshots
-
-![SeraPlot Live Preview](https://raw.githubusercontent.com/feur25/seraplot-documentation/main/seraplot-demo.gif)
+## Why this extension
 
 If you want to create charts live and get instant previews, this addon is made for you.
 A bit of context: this tool is a companion to my original library called SeraPlot. I’ve been developing the framework for over a year now. It was created to address my own needs — a fully-featured, highly customizable data tool, a real all-in-one solution: data visualization, neural networks, machine learning, and more.
