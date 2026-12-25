@@ -3,7 +3,7 @@
 const vscode = require("vscode");
 const cp = require("child_process");
 const path = require("path");
-const wheelLoader = require("./wheel/loader");
+const wheelLoader = require("../wheel/loader");
 
 const CACHE_KEY = "seraplot.frameworkCatalog";
 
@@ -52,7 +52,7 @@ function invalidateCatalog(ctx) {
 
 function runIntrospection(ctx) {
     const py = vscode.workspace.getConfiguration("seraplot").get("pythonPath", "python");
-    const script = path.join(ctx.extensionPath, "media", "introspect.py");
+    const script = path.join(ctx.extensionPath, "src", "catalog", "introspect.py");
     const wheelPath = (0, wheelLoader.getActiveWheelPath)();
     const env = { ...process.env };
     const startSpawn = (extraEnv, source, meta) =>

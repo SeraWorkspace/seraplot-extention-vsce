@@ -14,6 +14,7 @@ Thanks for helping SeraPlot for VS Code.
 src/
 ├── extension.js        activate / deactivate, command and view registration
 ├── state.js            the few values shared across modules (active preview, providers, status items)
+├── catalog/            introspected SeraPlot catalog, its Python probe and the Chart Studio view of it
 ├── commands/           editor commands (insert chart, config, demo, export)
 ├── editor/             reading the active document (imports, literals, context)
 ├── install/            SeraPlot install, update and version lookup on PyPI, npm and NuGet
@@ -24,8 +25,7 @@ src/
 ├── ui/                 icons and shared CSS
 ├── util/               language helpers, HTML escaping, spawn environment
 ├── views/              sidebar tree and webview views
-├── wheel/              local wheel install, switching and status
-└── runtimeCatalog.js   introspected SeraPlot catalog
+└── wheel/              local wheel install, switching and status
 ```
 
 Before pushing: `npm run lint`, `npm run format:check` and `npm test` — the test activates the extension against a stubbed VS Code API and checks that every command and view declared in `package.json` is registered.
