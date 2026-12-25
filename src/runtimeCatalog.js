@@ -3,7 +3,7 @@
 const vscode = require("vscode");
 const cp = require("child_process");
 const path = require("path");
-const wheelLoader = require("./wheelLoader");
+const wheelLoader = require("./wheel/loader");
 
 const CACHE_KEY = "seraplot.frameworkCatalog";
 

@@ -2,7 +2,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const wheelLoader = require("../wheelLoader");
+const wheelLoader = require("../wheel/loader");
 
 const state = require("../state");
 

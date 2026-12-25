@@ -24,8 +24,8 @@ src/
 ├── ui/                 icons and shared CSS
 ├── util/               language helpers, HTML escaping, spawn environment
 ├── views/              sidebar tree and webview views
-├── runtimeCatalog.js   introspected SeraPlot catalog
-└── wheelLoader.js      local wheel install and switching
+├── wheel/              local wheel install, switching and status
+└── runtimeCatalog.js   introspected SeraPlot catalog
 ```
 
 Before pushing: `npm run lint`, `npm run format:check` and `npm test` — the test activates the extension against a stubbed VS Code API and checks that every command and view declared in `package.json` is registered.
