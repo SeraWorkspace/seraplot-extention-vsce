@@ -1,7 +1,7 @@
 "use strict";
 
 const path = require("path");
-const runtimeCatalog = require("../runtimeCatalog");
+const runtimeCatalog = require("../catalog/runtime");
 const vscode = require("vscode");
 
 const insertCommands = require("../commands/insert");

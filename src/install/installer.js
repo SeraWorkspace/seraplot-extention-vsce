@@ -3,7 +3,7 @@
 const cp = require("child_process");
 const fs = require("fs");
 const path = require("path");
-const runtimeCatalog = require("../runtimeCatalog");
+const runtimeCatalog = require("../catalog/runtime");
 const vscode = require("vscode");
 
 const versionsModule = require("./versions");

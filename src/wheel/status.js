@@ -1,8 +1,8 @@
 "use strict";
 
-const runtimeCatalog = require("../runtimeCatalog");
+const runtimeCatalog = require("../catalog/runtime");
 const vscode = require("vscode");
-const wheelLoader = require("../wheelLoader");
+const wheelLoader = require("./loader");
 
 const state = require("../state");
 

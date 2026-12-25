@@ -4,11 +4,11 @@ const cp = require("child_process");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
-const runtimeCatalog = require("../runtimeCatalog");
+const runtimeCatalog = require("../catalog/runtime");
 const vscode = require("vscode");
 
 const editorContext = require("../editor/context");
-const studioCatalog = require("./studioCatalog");
+const studioCatalog = require("../catalog/studio");
 const preview = require("../preview/panel");
 const snippetBuild = require("../snippets/build");
 const demo = require("../snippets/demo");

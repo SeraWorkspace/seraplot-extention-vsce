@@ -2,9 +2,9 @@
 
 const fs = require("fs");
 const path = require("path");
-const runtimeCatalog = require("./runtimeCatalog");
+const runtimeCatalog = require("./catalog/runtime");
 const vscode = require("vscode");
-const wheelLoader = require("./wheelLoader");
+const wheelLoader = require("./wheel/loader");
 
 const insertCommands = require("./commands/insert");
 const installer = require("./install/installer");
