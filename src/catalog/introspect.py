@@ -1,9 +1,13 @@
-import json
-import sys
+import ast
 import inspect
 import io
+import json
+import os
+import shutil
+import sys
+import tempfile
 import warnings
-import ast
+from contextlib import contextmanager
 
 _real_stdout = sys.stdout
 sys.stdout = io.StringIO()
@@ -166,6 +170,19 @@ def dummy_for_kind(kind):
     return ""
 
 
+@contextmanager
+def scratch_folder():
+    origin = os.getcwd()
+    folder = tempfile.mkdtemp(prefix="seraplot_probe_")
+    os.chdir(folder)
+
+    try:
+        yield folder
+    finally:
+        os.chdir(origin)
+        shutil.rmtree(folder, ignore_errors=True)
+
+
 def try_probe(probe_obj, attr, sig_params, kwargs_struct):
     if probe_obj is None:
         return None
@@ -213,7 +230,10 @@ if ChartCls is not None:
         if not callable(m):
             continue
         sig, sig_params, kwargs_struct, sig_str, _ = parse_signature(m)
-        ret = try_probe(probe, attr, sig_params, kwargs_struct)
+
+        with scratch_folder():
+            ret = try_probe(probe, attr, sig_params, kwargs_struct)
+
         returns_chart = (ret is not None and type(ret).__name__ == chart_type_name)
         if not returns_chart:
             chain_terminals.add(attr)
