@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.2 - 2026-12-26
+
+- **No more stray files in your project**: reading the chart catalog used to leave an `.html` and a `.tmp` file in the folder VS Code was opened from. It now works in a temporary folder and cleans up after itself.
+- The Marketplace page starts with what the extension does and a demo, and links to the documentation, the notebooks and the discussions.
+
 ## 0.14.1 - 2026-12-19
 
 - **The built-in WebAssembly playground works again**: 0.14.0 shipped an empty `media/seraplot-web.js`, so the playground could never load the engine. Releases now pull the current SeraPlot bundle straight from Sera-workspace and refuse to package without it.
