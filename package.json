@@ -536,5 +536,8 @@
     "eslint": "^8.57.0",
     "prettier": "^3.3.3"
   },
-  "qna": "https://github.com/SeraWorkspace/Sera-workspace/discussions"
+  "qna": "https://github.com/SeraWorkspace/Sera-workspace/discussions",
+  "sponsor": {
+    "url": "https://seraworkspace.github.io/Sera-workspace/about/support.html"
+  }
 }
