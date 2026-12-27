@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SeraWorkspace/seraplot-extention-vsce/releases/latest"><img src="https://img.shields.io/github/v/release/SeraWorkspace/seraplot-extention-vsce?label=vsix&color=6366f1" alt="Latest release"></a>
+  <a href="https://github.com/SeraWorkspace/seraplot-extention-vsce/releases/latest"><img src="https://img.shields.io/badge/vsix-latest-6366f1" alt="Latest release"></a>
   <a href="https://github.com/SeraWorkspace/seraplot-extention-vsce/actions/workflows/ci.yml"><img src="https://github.com/SeraWorkspace/seraplot-extention-vsce/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/SeraWorkspace/Sera-workspace"><img src="https://img.shields.io/badge/engine-SeraPlot-0f172a" alt="SeraPlot engine"></a>
   <a href="https://github.com/SeraWorkspace/seraplot-extention-vsce/blob/main/LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-22c55e" alt="MIT"></a>
